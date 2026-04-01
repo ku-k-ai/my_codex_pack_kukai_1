@@ -1,0 +1,21 @@
+# Project-scoped Codex configuration
+# このファイルは trusted project のときだけ読み込まれる。
+
+model = "gpt-5.4"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "cached"
+model_reasoning_effort = "high"
+personality = "pragmatic"
+project_root_markers = [".git", "pyproject.toml"]
+
+[windows]
+sandbox = "elevated"
+
+[shell_environment_policy]
+include_only = ["PATH", "HOME", "USERPROFILE", "TMP", "TEMP"]
+
+[features]
+fast_mode = true
+multi_agent = true
+personality = true
